@@ -1,0 +1,10 @@
+mlx
+mlx-lm
+numpy
+scipy
+scikit-learn
+torch
+huggingface_hub
+pandas
+pyarrow
+matplotlib

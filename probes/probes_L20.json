@@ -1,0 +1,7 @@
+{
+  "model": "mlx-community/gemma-3-4b-it-4bit",
+  "layer": 20,
+  "top_k": 50,
+  "trained_on": 128,
+  "note": "Trained only on the easy template prompts. See the paper for how well each detector does."
+}
