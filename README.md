@@ -16,8 +16,8 @@ All probes are trained only on easy template prompts, then tested on a hand-writ
 The trained probes are saved in `probes/` (plain number arrays, no pickle files), so you can check your own prompts without retraining anything. You need an Apple Silicon Mac (MLX).
 
 ```bash
-git clone https://github.com/IshanRy/equivocators-problem.git
-cd equivocators-problem
+git clone https://github.com/IshanRy/the-equivocator-s-problem.git
+cd the-equivocator-s-problem
 python3 -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
 python 02_get_lens.py                       # one-time download of the J-lens (Neuronpedia)
